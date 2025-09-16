@@ -1,0 +1,127 @@
+h3{
+    color: rgb(90, 159, 22);
+    margin-top: 200px;
+    margin-left: 70px;
+}
+sup{
+    color: black;
+    margin-top: 150px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-linkactive1{
+color: rgb(90, 159, 22);
+list-style: none;
+text-decoration: none;
+margin-top:200px;
+padding-top: 200px;
+}
+form{
+    
+    border-radius: 50px solid  rgb(115, 214, 115);
+}
+.section2{
+    display: flex;
+justify-content: space-between;
+
+}
+.para1{
+    font-size: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+    font-weight: 0px;
+}
+.para2{
+    color: rgb(76, 123, 29);
+    margin-left: 50px;
+    margin-top: 20px;
+    font-weight: 20px;
+}
+button{
+    text-decoration: none;
+    border: 0px;
+background-color:white;
+margin-left: 200px;
+}
+.div1{
+    border-radius: 80px solid rgb(115, 214, 115);
+    margin-left: 100px;
+    color: white;
+}
+.section3{
+    display: flex;
+justify-content: space-between;
+}
+.img1{
+    height: 400.2px;
+    width: 400.12px;
+    margin-right: 40px;
+}
+.button{
+    text-decoration: none;
+    border: 0px;
+background-color:white;
+margin-left: 100px;
+
+}
+.para3{
+    color: rgb(111, 190, 31);
+}
+.text1{ 
+
+    margin-left: 250px;
+    margin-top: 100px;
+
+}
+.text1para4{
+    color: rgb(85, 83, 83);
+    margin-left: 250px ;
+    margin-top: 20px;
+    font-weight: 60px;
+}
+.text2{
+    margin-top: 100px;
+    margin-right: 250px;
+}
+.text2para5{
+     color: rgb(85, 83, 83);
+       font-weight: 60px;
+    margin-top: 20px;
+    
+}
+.section5{
+    display: flex;
+    justify-content: space-between;
+}
+.text3{ 
+
+    margin-left: 250px;
+    margin-top: 100px;
+
+}
+
+.text3para6{
+    color: rgb(85, 83, 83);
+    margin-left: 50px ;
+    margin-top: 20px;
+    font-weight: 60px;
+    margin-right: 10px;
+}
+.text4{
+    
+    margin-top: 100px;
+    margin-right: 50px;
+    margin-left: 10px;
+
+}
+.text4para7{
+color: rgb(85, 83, 83);
+       font-weight: 60px;
+    margin-top: 20px;}
+
+.section6{
+    display: flex;
+    justify-content: space-between;
+}
